@@ -1,0 +1,23 @@
+Third-Party Open Source Notices
+================================
+
+Antigravity 中文开发增强套件 (Antigravity ZH DevKit)
+Repository: https://github.com/ardenbright8-coder/antigravity-zh-devkit
+
+This distribution builds upon and includes components from the following MIT-licensed open-source projects:
+
+1. antigravity-chinese (Upstream Localization Base)
+   - Repository: https://github.com/yiheng8023/antigravity-chinese
+   - License: MIT License
+   - Copyright (c) 2026 Antigravity Chinese Localization Contributors
+
+2. koffi & @koromix/koffi-win32-x64 (v3.2.1)
+   - Purpose: Native Win32 FFI for Windows Virtual Desktop detection & multi-window restoration
+   - License: MIT License
+   - Copyright (c) Niels Martignène
+
+3. @electron/asar & jsdom (Development / Test Dependencies)
+   - Purpose: ASAR archive handling and DOM regression verification during packaging/testing
+   - License: MIT License
+
+Full MIT License text is included in the LICENSE file at the root of this repository/package.
